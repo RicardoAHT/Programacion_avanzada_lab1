@@ -1,0 +1,321 @@
+[
+  {
+    "type": "Librotexto",
+    "titulo": "Física Universitaria",
+    "isbn": "978-32-423-8000-0",
+    "precio": 110000.0,
+    "anioPublicacion": 2019,
+    "autores": [
+      {
+        "nombre": "Hugh D. Young",
+        "nacionalidad": "EE.UU."
+      },
+      {
+        "nombre": "Roger A. Freedman",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "nivelEducativo": "UNIVERSIDAD",
+    "stock": 2
+  },
+  {
+    "type": "Novela",
+    "titulo": "El Código Da Vinci",
+    "isbn": "978-0-385-50420-8",
+    "precio": 45000.0,
+    "anioPublicacion": 2003,
+    "autores": [
+      {
+        "nombre": "Dan Brown",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "MISTERIO",
+    "stock": 5
+  },
+  {
+    "type": "Novela",
+    "titulo": "Don Quijote de la Mancha",
+    "isbn": "978-84-376-0494-7",
+    "precio": 70000.0,
+    "anioPublicacion": 1605,
+    "autores": [
+      {
+        "nombre": "Miguel de Cervantes",
+        "nacionalidad": "España"
+      }
+    ],
+    "genero": "FICCION",
+    "stock": 3
+  },
+  {
+    "type": "Novela",
+    "titulo": "Dune",
+    "isbn": "978-0-441-17271-9",
+    "precio": 65000.0,
+    "anioPublicacion": 1965,
+    "autores": [
+      {
+        "nombre": "Frank Herbert",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "CIENCIA_FICCION",
+    "stock": 4
+  },
+  {
+    "type": "Novela",
+    "titulo": "Cien años de soledad",
+    "isbn": "978-0-06-088328-7",
+    "precio": 58000.0,
+    "anioPublicacion": 1967,
+    "autores": [
+      {
+        "nombre": "Gabriel García Márquez",
+        "nacionalidad": "Colombia"
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 6
+  },
+  {
+    "type": "Novela",
+    "titulo": "Crónica de una muerte anunciada",
+    "isbn": "978-0-307-38985-2",
+    "precio": 36000.0,
+    "anioPublicacion": 1981,
+    "autores": [
+      {
+        "nombre": "Gabriel García Márquez",
+        "nacionalidad": "Colombia"
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 5
+  },
+  {
+    "type": "Novela",
+    "titulo": "It",
+    "isbn": "978-1-5011-7681-9",
+    "precio": 58000.0,
+    "anioPublicacion": 1986,
+    "autores": [
+      {
+        "nombre": "Stephen King",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 4
+  },
+  {
+    "type": "Novela",
+    "titulo": "Matar a un ruiseñor",
+    "isbn": "978-0-06-112008-4",
+    "precio": 40000.0,
+    "anioPublicacion": 1960,
+    "autores": [
+      {
+        "nombre": "Harper Lee",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 4
+  },
+  {
+    "type": "Librotexto",
+    "titulo": "Química",
+    "isbn": "978-32-423-6000-0",
+    "precio": 99000.0,
+    "anioPublicacion": 2016,
+    "autores": [
+      {
+        "nombre": "Raymond Chang",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "nivelEducativo": "UNIVERSIDAD",
+    "stock": 2
+  },
+  {
+    "type": "Novela",
+    "titulo": "La sombra del viento",
+    "isbn": "978-84-08-05190-1",
+    "precio": 48000.0,
+    "anioPublicacion": 2001,
+    "autores": [
+      {
+        "nombre": "Carlos Ruiz Zafón",
+        "nacionalidad": "España"
+      }
+    ],
+    "genero": "MISTERIO",
+    "stock": 6
+  },
+  {
+    "type": "Novela",
+    "titulo": "Orgullo y prejuicio",
+    "isbn": "978-0-19-953556-9",
+    "precio": 35000.0,
+    "anioPublicacion": 1813,
+    "autores": [
+      {
+        "nombre": "Jane Austen",
+        "nacionalidad": "Reino Unido"
+      }
+    ],
+    "genero": "ROMANCE",
+    "stock": 5
+  },
+  {
+    "type": "Novela",
+    "titulo": "1984",
+    "isbn": "978-0-452-28423-4",
+    "precio": 42000.0,
+    "anioPublicacion": 1949,
+    "autores": [
+      {
+        "nombre": "George Orwell",
+        "nacionalidad": "Reino Unido"
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 5
+  },
+  {
+    "type": "Novela",
+    "titulo": "El Principito",
+    "isbn": "978-0-15-601219-5",
+    "precio": 30000.0,
+    "anioPublicacion": 1943,
+    "autores": [
+      {
+        "nombre": "Antoine de Saint-Exupéry",
+        "nacionalidad": "Francia"
+      }
+    ],
+    "genero": "FICCION",
+    "stock": 8
+  },
+  {
+    "type": "Novela",
+    "titulo": "El padrino",
+    "isbn": "978-0-19-953756-7",
+    "precio": 200000.0,
+    "anioPublicacion": 1960,
+    "autores": [
+      {
+        "nombre": "Mario Puzo",
+        "nacionalidad": "EEUU"
+      }
+    ],
+    "genero": "DRAMA",
+    "stock": 6
+  },
+  {
+    "type": "Novela",
+    "titulo": "Fahrenheit 451",
+    "isbn": "978-1-4516-7331-9",
+    "precio": 38000.0,
+    "anioPublicacion": 1953,
+    "autores": [
+      {
+        "nombre": "Ray Bradbury",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "CIENCIA_FICCION",
+    "stock": 5
+  },
+  {
+    "type": "Novela",
+    "titulo": "El Señor de los Anillos",
+    "isbn": "978-0-261-10238-3",
+    "precio": 120000.0,
+    "anioPublicacion": 1954,
+    "autores": [
+      {
+        "nombre": "J. R. R. Tolkien",
+        "nacionalidad": "Reino Unido"
+      }
+    ],
+    "genero": "FICCION",
+    "stock": 3
+  },
+  {
+    "type": "Librotexto",
+    "titulo": "Álgebra Lineal",
+    "isbn": "978-84-9988-000-1",
+    "precio": 89900.0,
+    "anioPublicacion": 2020,
+    "autores": [
+      {
+        "nombre": "Gilbert Strang",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "nivelEducativo": "UNIVERSIDAD",
+    "stock": 3
+  },
+  {
+    "type": "Librotexto",
+    "titulo": "Biología",
+    "isbn": "978-32-423-7000-0",
+    "precio": 105000.0,
+    "anioPublicacion": 2018,
+    "autores": [
+      {
+        "nombre": "Neil A. Campbell",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "nivelEducativo": "UNIVERSIDAD",
+    "stock": 2
+  },
+  {
+    "type": "Novela",
+    "titulo": "El nombre de la rosa",
+    "isbn": "978-84-663-0623-9",
+    "precio": 52000.0,
+    "anioPublicacion": 1980,
+    "autores": [
+      {
+        "nombre": "Umberto Eco",
+        "nacionalidad": "Italia"
+      }
+    ],
+    "genero": "MISTERIO",
+    "stock": 4
+  },
+  {
+    "type": "Librotexto",
+    "titulo": "Anatomía de Gray",
+    "isbn": "978-32-423-5000-0",
+    "precio": 135000.0,
+    "anioPublicacion": 2015,
+    "autores": [
+      {
+        "nombre": "Henry Gray",
+        "nacionalidad": "Reino Unido"
+      }
+    ],
+    "nivelEducativo": "UNIVERSIDAD",
+    "stock": 1
+  },
+  {
+    "type": "Novela",
+    "titulo": "Fundación",
+    "isbn": "978-84-450-7563-9",
+    "precio": 59900.0,
+    "anioPublicacion": 1951,
+    "autores": [
+      {
+        "nombre": "Isaac Asimov",
+        "nacionalidad": "EE.UU."
+      }
+    ],
+    "genero": "CIENCIA_FICCION",
+    "stock": 3
+  }
+]
